@@ -2,9 +2,37 @@
 
 Browse these intros in Retropia 4.0 Preview 6 under **Settings → Startup Video Hub**. Choose **Preview** for a silent animation. Download a video once, then use **Play** to hear it with sound. Assign it to a theme or set it as the default. The app checks the size and SHA-256 digest before saving each download.
 
-All four intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. The MP4s are smaller mobile copies of the Volume 1 originals.
+All seven intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. Choose **Refresh** in the Hub to see all seven. The four original intros are still available below.
 
-## Dragon Seal
+## Volume 2
+
+### Vault Unlocked
+
+[![Vault Unlocked silent preview](previews/Retropia-Vault-Unlocked.gif)](videos/Retropia-Vault-Unlocked.mp4)
+
+A steel dial turns and the vault doors part to reveal Retropia in gold.
+
+[Download Vault Unlocked with sound](videos/Retropia-Vault-Unlocked.mp4?raw=true) · 6.3 MB
+
+### Sunset Shore
+
+[![Sunset Shore silent preview](previews/Retropia-Sunset-Shore.gif)](videos/Retropia-Sunset-Shore.mp4)
+
+A sailboat crosses a pixel-art sunset as the letters of Retropia land above the surf.
+
+[Download Sunset Shore with sound](videos/Retropia-Sunset-Shore.mp4?raw=true) · 1.7 MB
+
+### Tilt Fever
+
+[![Tilt Fever silent preview](previews/Retropia-Tilt-Fever.gif)](videos/Retropia-Tilt-Fever.mp4)
+
+A chrome pinball lights up six neon bumpers before the Retropia jackpot.
+
+[Download Tilt Fever with sound](videos/Retropia-Tilt-Fever.mp4?raw=true) · 6.4 MB
+
+## Volume 1
+
+### Dragon Seal
 
 [![Dragon Seal silent preview](previews/Retropia-Dragon-Seal.gif)](videos/Retropia-Dragon-Seal.mp4)
 
@@ -12,7 +40,7 @@ A gold-scaled dragon circles a temple skyline as the Retropia name appears in a 
 
 [Download Dragon Seal with sound](videos/Retropia-Dragon-Seal.mp4?raw=true) · 9.6 MB
 
-## Quarter Shift
+### Quarter Shift
 
 [![Quarter Shift silent preview](previews/Retropia-Quarter-Shift.gif)](videos/Retropia-Quarter-Shift.mp4)
 
@@ -20,7 +48,7 @@ Fly through a neon arcade and dive into a pixel-art game with a rocket, a coin t
 
 [Download Quarter Shift with sound](videos/Retropia-Quarter-Shift.mp4?raw=true) · 9.8 MB
 
-## Orbital Dawn
+### Orbital Dawn
 
 [![Orbital Dawn silent preview](previews/Retropia-Orbital-Dawn.gif)](videos/Retropia-Orbital-Dawn.mp4)
 
@@ -28,7 +56,7 @@ Race through a starfield towards a ringed planet as the sun lights up a chrome R
 
 [Download Orbital Dawn with sound](videos/Retropia-Orbital-Dawn.mp4?raw=true) · 9.3 MB
 
-## Night Circuit
+### Night Circuit
 
 [![Night Circuit silent preview](previews/Retropia-Night-Circuit.gif)](videos/Retropia-Night-Circuit.mp4)
 
