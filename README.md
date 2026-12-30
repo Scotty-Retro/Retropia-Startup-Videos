@@ -2,7 +2,31 @@
 
 Browse these intros in Retropia 4.0 Preview 6 under **Settings → Startup Video Hub**. Choose **Preview** for a silent animation. Download a video once, then use **Play** to hear it with sound. Assign it to a theme or set it as the default. The app checks the size and SHA-256 digest before saving each download.
 
-All seven intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. Choose **Refresh** in the Hub to see all seven. The four original intros are still available below.
+All ten intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. Choose **Refresh** in the Hub to see all ten. The four original intros are still available below.
+
+## Volume 3 · Three new intros
+
+Each title links to the full MP4 with sound. The animated previews below are silent.
+
+### [Moonpool](videos/Retropia-Moonpool.mp4?raw=true)
+
+[![Moonpool animated preview](previews/Retropia-Moonpool.gif)](videos/Retropia-Moonpool.mp4?raw=true)
+
+Two koi circle a golden moon as ripples of light reveal Retropia. · 5.1 MB
+
+### [Snowline Rally](videos/Retropia-Snowline.mp4?raw=true)
+
+[![Snowline Rally animated preview](previews/Retropia-Snowline.gif)](videos/Retropia-Snowline.mp4?raw=true)
+
+Race through a snow-covered mountain pass towards a chequered finish at sunset. · 5.1 MB
+
+### [Starshift Disco](videos/Retropia-Starshift.mp4?raw=true)
+
+[![Starshift Disco animated preview](previews/Retropia-Starshift.gif)](videos/Retropia-Starshift.mp4?raw=true)
+
+A spinning mirror ball lights a runway of neon tiles in deep space. · 5.1 MB
+
+Retropia Originals · Custom animation with audio generated using OpenAI Sound.
 
 ## Volume 2
 
