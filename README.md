@@ -2,7 +2,35 @@
 
 Browse these intros in Retropia 4.0 Preview 6 under **Settings → Startup Video Hub**. Choose **Preview** for a silent animation. Download a video once, then use **Play** to hear it with sound. Assign it to a theme or set it as the default. The app checks the size and SHA-256 digest before saving each download.
 
-All ten intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. Choose **Refresh** in the Hub to see all ten. The four original intros are still available below.
+All fourteen intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. Choose **Refresh** in the Hub to see all fourteen. The four original intros are still available below.
+
+## Volume 4 · Four arcade intros
+
+Select an animation for the MP4 with stereo sound. Find the matching [full themes](https://github.com/Scotty-Retro/Retropia-Themes) and [system logos](https://github.com/Scotty-Retro/Retropia-Assets).
+
+### [Chrome Circuit](videos/Retropia-Chrome.mp4?raw=true)
+
+[![Chrome Circuit animated preview](previews/Retropia-Chrome.gif)](videos/Retropia-Chrome.mp4?raw=true)
+
+Chrome badges circle the arcade floor before five machines line up beneath the Retropia name.
+
+### [Sundown Saloon](videos/Retropia-Sundown.mp4?raw=true)
+
+[![Sundown Saloon animated preview](previews/Retropia-Sundown.gif)](videos/Retropia-Sundown.mp4?raw=true)
+
+A turquoise crosshair tracks three gold star targets across the saloon. Each hit sends sparks over the floorboards.
+
+### [Cinder Keep](videos/Retropia-Cinder.mp4?raw=true)
+
+[![Cinder Keep animated preview](previews/Retropia-Cinder.gif)](videos/Retropia-Cinder.mp4?raw=true)
+
+A winged ember crest unfolds between a dragon and a fortress as three gold rings spin around it.
+
+### [Midnight Trench](videos/Retropia-Trench.mp4?raw=true)
+
+[![Midnight Trench animated preview](previews/Retropia-Trench.gif)](videos/Retropia-Trench.mp4?raw=true)
+
+A school of silver fish passes through a sonar sweep above the lights of a submerged city.
 
 ## Volume 3 · Three new intros
 
