@@ -2,7 +2,29 @@
 
 Browse these intros in Retropia 4.0 Preview 6 under **Settings → Startup Video Hub**. Choose **Preview** for a silent animation. Download a video once, then use **Play** to hear it with sound. Assign it to a theme or set it as the default. The app checks the size and SHA-256 digest before saving each download.
 
-All fourteen intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. Choose **Refresh** in the Hub to see all fourteen. The four original intros are still available below.
+All seventeen intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. Choose **Refresh** in the Hub to see all seventeen. The four original intros are still available below.
+
+## Volume 5 · Neon Glass
+
+Select a preview to play the eight-second film with its own stereo sound. Use the matching [neon logos and backgrounds](https://github.com/Scotty-Retro/Retropia-Assets) or download a [complete theme](https://github.com/Scotty-Retro/Retropia-Themes).
+
+### [Kitsune Bloom](videos/Retropia-Bloom.mp4?raw=true)
+
+[![Kitsune Bloom animated preview](previews/Retropia-Bloom.gif)](videos/Retropia-Bloom.mp4?raw=true)
+
+Petals gather around a five-point blossom before a rose neon sign lights up the valley.
+
+### [Clockwork Tilt](videos/Retropia-Coil.mp4?raw=true)
+
+[![Clockwork Tilt animated preview](previews/Retropia-Coil.gif)](videos/Retropia-Coil.mp4?raw=true)
+
+A steel ball lights three bumpers as brass gears turn beneath the amber sign.
+
+### [Solar Pursuit](videos/Retropia-Solar.mp4?raw=true)
+
+[![Solar Pursuit animated preview](previews/Retropia-Solar.gif)](videos/Retropia-Solar.mp4?raw=true)
+
+A star tunnel accelerates past a ringed planet and opens into a cyan neon sign.
 
 ## Volume 4 · Four arcade intros
 
