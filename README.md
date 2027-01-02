@@ -1,8 +1,36 @@
 # Retropia Startup Videos
 
-Browse these intros in Retropia 4.0 Preview 6 under **Settings → Startup Video Hub**. Choose **Preview** for a silent animation. Download a video once, then use **Play** to hear it with sound. Assign it to a theme or set it as the default. The app checks the size and SHA-256 digest before saving each download.
+Browse these intros in Retropia 4.0 Preview 6 or later under **Settings → Startup Video Hub**. Choose **Preview** for a silent animation. Download a video once, then use **Play** to hear it with sound. Assign it to a theme or set it as the default. The app checks the size and SHA-256 digest before saving each download.
 
-All seventeen intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. Choose **Refresh** in the Hub to see all seventeen. The four original intros are still available below.
+All twenty-one intros run for eight seconds at 1920 × 1080 and 30 fps, with H.264 video and AAC stereo sound. Choose **Refresh** in the Hub to see all twenty-one. The four original intros are still available below.
+
+## Volume 7 · Live Wire and the shooting galleries
+
+Select a preview to play the intro with sound. Find the [matching themes](https://github.com/Scotty-Retro/Retropia-Themes) in Theme Hub and the [full instrumentals](https://github.com/Scotty-Retro/Retropia-Music) in Music Hub.
+
+### [Live Wire](videos/Retropia-Live-Wire.mp4?raw=true)
+
+[![Live Wire animated preview](previews/Retropia-Live-Wire.gif)](videos/Retropia-Live-Wire.mp4?raw=true)
+
+Neon tubes spark to life on dark brick as the signs cycle from NES to Mega Drive and MAME. Music by Retropia Originals, [Voltage Parade](https://github.com/Scotty-Retro/Retropia-Music/blob/main/tracks/voltage_parade.ogg).
+
+### [Ricochet Pier](videos/Retropia-Ricochet-Pier.mp4?raw=true)
+
+[![Ricochet Pier animated preview](previews/Retropia-Ricochet-Pier.gif)](videos/Retropia-Ricochet-Pier.mp4?raw=true)
+
+Three tin targets pop up above the waves. A moving sight knocks them down in a shower of carnival confetti. Music by Retropia Originals, [Boardwalk Bounce](https://github.com/Scotty-Retro/Retropia-Music/blob/main/tracks/boardwalk_bounce.ogg).
+
+### [Containment Shift](videos/Retropia-Containment-Shift.mp4?raw=true)
+
+[![Containment Shift animated preview](previews/Retropia-Containment-Shift.gif)](videos/Retropia-Containment-Shift.mp4?raw=true)
+
+A scanner sweeps the laboratory, locks on to the mantis and opens a pair of hazard shutters. Music by Retropia Originals, [Sector Lockdown](https://github.com/Scotty-Retro/Retropia-Music/blob/main/tracks/sector_lockdown.ogg).
+
+### [High Noon Circuit](videos/Retropia-High-Noon-Circuit.mp4?raw=true)
+
+[![High Noon Circuit animated preview](previews/Retropia-High-Noon-Circuit.gif)](videos/Retropia-High-Noon-Circuit.mp4?raw=true)
+
+A brass sheriff’s badge spins between two robot gunslingers as sparks scatter across the desert. Music by Retropia Originals, [Brass and Dust](https://github.com/Scotty-Retro/Retropia-Music/blob/main/tracks/brass_and_dust.ogg).
 
 ## Volume 5 · Neon Glass
 
